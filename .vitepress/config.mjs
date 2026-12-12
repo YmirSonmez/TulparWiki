@@ -51,7 +51,7 @@ export default defineConfig({
     sidebar,
     search: { provider: 'local' },
     outline: [2, 3],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/YmirSonmez/TulparWiki' }],
+    socialLinks: [{ icon: 'discord', link: 'https://discord.gg/rxWA7MdnbV' }, { icon: 'github', link: 'https://github.com/YmirSonmez/TulparWiki' }],
     editLink: { pattern: 'https://github.com/YmirSonmez/TulparWiki/edit/main/:path', text: 'Edit this page' },
   },
 });
