@@ -15,7 +15,7 @@ starts by itself, taken from your profile files.
 - Paper 26.3 (Folia supported), Java 25
 - TulparBootstrap (free platform plugin)
 - A database configured in `plugins/TulparDelivery/database.yml`. Without a database the module does not start.
-- Optional: Vault (money rewards), PlaceholderAPI (placeholders), AuthMe (offline rewards after login)
+- Optional: Vault + any economy plugin (money rewards), PlaceholderAPI (placeholders), AuthMe (offline rewards after login)
 
 ## Installation
 

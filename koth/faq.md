@@ -25,7 +25,7 @@ That cannot happen with `data/state.yml` present. If you deleted the file, the s
 Money prizes need Vault and an economy plugin. Items and commands do not need Vault.
 
 **Does it run on Folia?**
-It is built and tested on Paper 26.3. Folia is not verified yet.
+It runs on Paper 26.3. Folia is not supported.
 
 **Can I rename or turn off a command?**
 Yes. Edit `commands.yml` (name, enabled, permission, aliases) and run `/koth admin reload`. See [commands](./commands).

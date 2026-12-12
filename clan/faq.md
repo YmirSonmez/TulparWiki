@@ -15,7 +15,7 @@ and that the clans have enough members to be in the league. New clans join the l
 
 **I was kicked from a clan but cannot join another.** A leave cooldown applies after leaving; see `leaveCooldownDays` in `modules/core/config.yml`.
 
-**The clan bank says it is unavailable.** The bank needs a Vault economy provider. Check that Vault and an economy plugin are installed.
+**The clan bank says it is unavailable.** The bank needs an economy: Vault plus any economy plugin. Check that both are installed.
 
 **My clan closed.** Upkeep was not paid within the grace days. Deposit money into the clan bank before the grace period ends.
 

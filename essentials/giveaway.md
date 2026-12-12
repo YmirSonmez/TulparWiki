@@ -37,4 +37,3 @@ start. Keep one template per giveaway type; a template runs at most one giveaway
 
 ## Limits
 
-This module's guide marks it as not yet tested on a live server. Test it on a copy of your server before a big event.

@@ -32,7 +32,7 @@ In `modules/economy/config.yml`:
 
 ## Vault
 
-When Vault is installed, the Economy module registers itself as the Vault economy, so other plugins can take and give
+When Vault is installed, the Economy module registers itself in Vault (the bridge every economy plugin uses), so other plugins can take and give
 money through Vault.
 
 ## Notes

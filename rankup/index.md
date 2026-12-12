@@ -31,7 +31,7 @@ Players open `/vip` to see their own package and every tier's perks and gift.
 - Java 25
 - TulparBootstrap (free platform, hard dependency)
 - LuckPerms (ranks and VIP packages are LuckPerms groups; without it they are unavailable)
-- Optional: Vault (money requirements), PlaceholderAPI (playtime and balance placeholders), SuperiorSkyblock2 (rank reset on island leave)
+- Optional: Vault + any economy plugin (money requirements), PlaceholderAPI (playtime and balance placeholders), SuperiorSkyblock2 (rank reset on island leave)
 
 Folia is marked as supported in the plugin file. Use Paper 26.3 as the main target.
 

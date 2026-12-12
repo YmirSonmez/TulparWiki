@@ -75,8 +75,8 @@ and balance, then run `/duel admin bets resolve <bet> refund|pay|done`. See [Rec
 
 ## Money bets are not paid
 
-Money bets need the economy named in `economy` in `modules/bets/config.yml` (default `vault`, which needs Vault and a
-Vault economy plugin). Items are not taxed; money is taxed by `taxPercent`. Bets never run in ranked matches.
+Money bets need the economy named in `economy` in `modules/bets/config.yml` (default `vault`, which needs Vault and
+any economy plugin behind it). Items are not taxed; money is taxed by `taxPercent`. Bets never run in ranked matches.
 
 ## Can a player play a ranked match with their own kit?
 

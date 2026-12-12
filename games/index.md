@@ -31,7 +31,7 @@ bet is checked against the player's balance and the configured limits before any
 
 1. Download TulparBootstrap and Tulpar Games.
 2. Put both jars in `plugins/` and start the server once.
-3. Optional: install Vault or CoinsEngine, then restart.
+3. Optional: connect an economy (any economy plugin through Vault, or CoinsEngine), then restart.
 
 ## First 5 minutes
 

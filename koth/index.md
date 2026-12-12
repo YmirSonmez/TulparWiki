@@ -28,9 +28,9 @@ removed. Each koth is either a **capture** (hold the zone alone for a set time) 
 - Java 25
 - TulparBootstrap (free platform, hard dependency)
 - TulparArena (free, included in the download; hard dependency: it builds the arenas)
-- Optional: Vault (money prizes), PlaceholderAPI (placeholders)
+- Optional: Vault + any economy plugin (money prizes), PlaceholderAPI (placeholders)
 
-Folia is not verified yet. Use Paper.
+Folia is not supported; use Paper.
 
 ## Installation
 

@@ -13,7 +13,7 @@ play a playoff for the season title.
 
 - Paper 26.3, Java 25 (Folia supported)
 - **TulparBootstrap** (required, free platform)
-- **Vault** (optional): the clan bank and upgrades use a Vault economy
+- **Vault** (optional): the clan bank and upgrades use your economy plugin through Vault
 - **TulparArena** (optional): needed only for clan wars
 - **PlaceholderAPI** (optional): the `%tulparclan_...%` placeholders
 

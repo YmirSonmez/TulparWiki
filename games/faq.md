@@ -14,7 +14,7 @@ The amount is outside `minContribution` and `maxContribution`, or the player's b
 `modules/jackpot/config.yml`.
 
 **"The economy system is unavailable right now."**
-No economy is connected. Install Vault or CoinsEngine and restart, or set `defaultCurrency` to a currency that exists.
+No economy is connected. Connect an economy (any economy plugin through Vault, or CoinsEngine) and restart, or set `defaultCurrency` to a currency that exists.
 
 **"Slow down, wait a few seconds."**
 The jackpot join cooldown (`joinCooldownSeconds`, default 3) is still running.

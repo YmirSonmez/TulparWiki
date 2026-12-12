@@ -33,7 +33,7 @@ The defaults are:
 - `kap`: winner gets a command reward (a crate key), 5000 money; participation 500 money.
 - `puan`: winner gets a crate key and 5000 money; second 2500 money; third nothing listed; participation 500 money.
 
-Money prizes use Vault. Without a Vault economy the money part cannot be paid.
+Money prizes are paid through Vault, so any economy plugin works. Without an economy plugin behind Vault the money part cannot be paid.
 
 ## Offline winners
 
