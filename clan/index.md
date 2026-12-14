@@ -5,6 +5,8 @@ description: Clans with a bank, homes, alliances, a monthly war league and a sea
 
 # Clan
 
+![Clan](/market/clan/banner.png)
+
 Tulpar Clan lets players found a clan with a shared bank, clan homes, alliances and rivalries, and upgrades bought from
 the bank. An optional war league runs monthly: clans are paired each week and fight in arenas, and the top four clans
 play a playoff for the season title.

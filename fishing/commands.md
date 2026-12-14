@@ -11,7 +11,7 @@ description: Every Tulpar Fishing command, its permission, and how to rename or 
 | `/fishing rod` | Rod menu: level, bonuses and upgrade | `tulparfishing.use` |
 | `/fishing catalog` | Menu of the fish you have caught | `tulparfishing.use` |
 | `/fishing tournament` (`tour`) | Running tournament, standings, next start | `tulparfishing.use` |
-| `/fishing top` | Tournament standings in chat | `tulparfishing.use` |
+| `/fishing top` | Tournament standings and your gap to the nearest rival | `tulparfishing.use` |
 | `/fishing tutorial` (`howto`) | How each game is played; a click starts a practice round | `tulparfishing.use` |
 | `/fishing practice [game]` | Practice round of one game type, without a fish | `tulparfishing.use` |
 | `/fishing admin reload` (`rl`) | Reads all files and menus again | `tulparfishing.admin` |

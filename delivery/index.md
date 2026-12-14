@@ -5,6 +5,8 @@ description: "Delivery seasons for Paper 26.3: players hand in items for points,
 
 # TulparDelivery
 
+![TulparDelivery](/market/delivery/banner.png)
+
 TulparDelivery runs weekly delivery seasons. Your server decides which items it needs, for example wheat and
 pumpkins one week, ores the next. Players hand those items in through a menu and earn points per item. Each
 category has its own ranking and personal tiers. When a season ends, the rankings are rewarded and the next season

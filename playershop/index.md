@@ -5,6 +5,8 @@ description: Physical player shops, the Global Bazaar, timed auctions, buy order
 
 # Player Shop
 
+![Player Shop](/market/playershop/banner.png)
+
 Tulpar Player Shop is a player trading system. Players place **shop blocks** in the world, sell or buy from them, browse
 one **Global Bazaar** across the server, bid in **timed auctions**, leave **buy orders** that wait for a price and bid for
 **ad slots**. Stock is kept in one record that every channel uses, so a physical shop and the Bazaar never sell the same

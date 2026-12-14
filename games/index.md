@@ -5,6 +5,8 @@ description: Chat games, a daily jackpot, coin flips, dice duels and a slot mach
 
 # Tulpar Games
 
+![Tulpar Games](/market/games/banner.png)
+
 Tulpar Games adds chat games that anyone can answer in a second, a daily jackpot that pools players' money into one
 draw, one-on-one coin flips and dice duels, and a slot machine. Every game is a menu or a chat question. Every
 bet is checked against the player's balance and the configured limits before any money moves.

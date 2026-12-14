@@ -18,6 +18,7 @@ Requires PlaceholderAPI. Each placeholder is `%tulparfishing_<name>%`.
 | `tournament_participants` | `7` |
 | `tournament_my_score` | `34` |
 | `tournament_my_rank` | `2` |
+| `tournament_race` | Your gap to the next rank, or your lead over second place |
 | `tournament_next` | the next scheduled tournament's name |
 | `tournament_starts_in` | the time until it starts |
 | `top_<n>_name` | the player in place n |

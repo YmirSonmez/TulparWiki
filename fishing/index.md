@@ -5,6 +5,8 @@ description: Catch games for every bite, rarities, rod upgrades and scheduled fi
 
 # Tulpar Fishing
 
+![Tulpar Fishing](/market/fishing/banner.png)
+
 Tulpar Fishing replaces vanilla fishing. Every bite comes from a fish table and is played as a short catch game:
 the fish picks its game, every game has a time limit, and a fish that gets away is gone. Players upgrade their
 rod, record every species in the catalog, and join tournaments that run on a schedule and pay the top places.

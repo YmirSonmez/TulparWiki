@@ -5,6 +5,8 @@ description: Claim farmer NPC that stores everything dropped in your claim, with
 
 # Tulpar Farmer
 
+![Tulpar Farmer](/market/farmer/banner.png)
+
 A farmer is an NPC you place inside your claim. Every plain item that drops in that claim goes into the farmer's
 storage instead of the ground. Each material has its own storage, its own level ladder and its own capacity. You take
 items back, sell them from the menu, or let a full product sell itself while you are online.

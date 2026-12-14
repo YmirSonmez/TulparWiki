@@ -6,6 +6,8 @@ order: 1
 
 # Tulpar Upgradable Tools
 
+![Tulpar Upgradable Tools](/market/upgradabletools/banner.png)
+
 Tulpar Upgradable Tools gives every pickaxe, axe, shovel, hoe, shears, sword, spear, mace, bow, crossbow, trident and piece of armour a **mastery path**. Start using an item and its mastery begins. Each tier asks for a few **quests** (picked from the tool's group) and some **materials**. When both are done, you upgrade the tool and it earns **rewards**: enchantments past the vanilla limit, stats, abilities and kill effects.
 
 Progress is stored on the item itself. There is no database table to set up.

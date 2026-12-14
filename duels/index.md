@@ -5,10 +5,12 @@ description: Crash-safe 1v1 to 3v3 duels with generated arenas, ranked ELO queue
 
 # Tulpar Duels
 
+![Tulpar Duels](/market/duels/banner.png)
+
 Tulpar Duels is a complete duels plugin. Players challenge each other, join a ranked ELO queue, or form parties and
 fight 2v2 and 3v3. Arenas are generated from 14 themes, so there is no schematic to build and no world to prepare.
 Every fight is backed by a state journal on disk: the player's full state is written **before** the fight starts and
-is given back from that journal after a crash, so no item is ever lost or duplicated.
+can be restored after a crash. See [recovery](./recovery) for how unsaved loot is handled.
 
 Every message, menu, dialog, mode, kit and arena theme is a file. Players never have to type a command: `/duel`
 opens the main menu.

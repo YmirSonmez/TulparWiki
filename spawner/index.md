@@ -5,6 +5,8 @@ description: Stackable spawners that drop hittable loot instead of mobs. Stack m
 
 # Tulpar Spawner
 
+![Tulpar Spawner](/market/spawner/banner.png)
+
 Tulpar Spawner keeps the spawner block and changes what it gives. Spawners here do not spawn mobs. A glass cube appears
 above the block; every hit grows it, and when it bursts it drops the loot of **every type stacked in that block**. Stack
 more spawners and the reward grows with it.

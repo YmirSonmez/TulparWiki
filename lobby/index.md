@@ -5,6 +5,8 @@ description: The lobby server for your network. A server selector with live play
 
 # Tulpar Lobby
 
+![Tulpar Lobby](/market/lobby/banner.png)
+
 Tulpar Lobby turns a Paper server into the lobby of your network. Players arrive, get a compass that opens a server
 selector with the live player count and state of every server, and can move between servers with one click. The
 lobby world is protected and light: no block breaking, no hunger, no mobs, and other worlds are unloaded while nobody

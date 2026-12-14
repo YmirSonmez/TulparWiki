@@ -5,6 +5,8 @@ description: Tab list, sidebar, name tags, nameplates, per-viewer glow and boss 
 
 # Tulpar HUD
 
+![Tulpar HUD](/market/hud/banner.png)
+
 Tulpar HUD is the one plugin that writes a player's screen: the tab list header and footer, the sidebar, name tags, multi-line nameplates above heads, per-viewer glow and boss bars. Other plugins do not draw on the screen themselves. They add a layer (a season board, a duel timer, a freeze), and TulparHud shows the top layer of each kind to each player.
 
 ## Features

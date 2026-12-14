@@ -5,6 +5,8 @@ description: The arena engine of the Tulpar match plugins - templates, warm pool
 
 # Tulpar Arena
 
+![Tulpar Arena](/market/arena/banner.png)
+
 Tulpar Arena is the engine that builds, pools and resets the arenas used by Tulpar's match plugins. A template is an
 arena definition (a blank area, a captured WorldEdit build, or a generated map). The engine keeps a pool of ready
 instances of each template, starts one session per match, lets spectators watch, and resets or removes each instance

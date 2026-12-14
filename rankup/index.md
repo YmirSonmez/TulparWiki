@@ -5,6 +5,8 @@ description: A rank ladder on a LuckPerms track and VIP packages sold as coupons
 
 # Tulpar Rankup
 
+![Tulpar Rankup](/market/rankup/banner.png)
+
 Tulpar Rankup gives your server a rank ladder and VIP packages. Ranks are the groups of one LuckPerms track, in track order.
 A player opens `/rankup`, sees every rank with its requirements and rewards, and buys the next one when the requirements are met.
 VIP packages use the same model: each one is a LuckPerms group, sold as a coupon that upgrades the player and adds days.

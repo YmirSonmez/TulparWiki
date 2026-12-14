@@ -5,6 +5,8 @@ description: Staff tools for vanish, freeze, chat filters, staff stats and ready
 
 # Tulpar Moderation
 
+![Tulpar Moderation](/market/moderation/banner.png)
+
 Tulpar Moderation gives your staff team one plugin for the daily work: a vanish mode with levels, freezing a player in
 place while you check them, chat filters, staff statistics, staff chat, and ready-made answers for players. Every panel
 opens from a menu, and every message and menu is a file you can edit.

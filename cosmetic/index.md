@@ -5,6 +5,8 @@ description: Tags, prefixes, chat colours and glows that players pick in menus, 
 
 # Tulpar Cosmetic
 
+![Tulpar Cosmetic](/market/cosmetic/banner.png)
+
 Tulpar Cosmetic lets players wear a look of their own. Every player has four cosmetic **slots**: tag, prefix, chat colour
 and glow. In each slot a player picks one option from a menu, and the choice shows in chat, on the glow and in item links.
 

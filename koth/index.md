@@ -5,6 +5,8 @@ description: Scheduled king-of-the-hill rounds, each in an arena built for it, w
 
 # Tulpar Koth
 
+![Tulpar Koth](/market/koth/banner.png)
+
 Tulpar Koth runs king-of-the-hill rounds on a weekly schedule. When a koth starts, the architect engine of TulparArena builds a new
 arena, a raised podium is placed in the middle with the zone on top, and players fight for it. When the koth ends the arena is
 removed. Each koth is either a **capture** (hold the zone alone for a set time) or a **score** (points for every second alone in the zone).

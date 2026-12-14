@@ -5,6 +5,8 @@ description: Server-wide goals the whole community fills together. Stages, objec
 
 # Milestones
 
+![Milestones](/market/milestones/banner.png)
+
 Tulpar Milestones makes the server's progress shared. A **goal** (a chain) is a row of **stages**, and each stage is a set
 of **objectives**: donations, delivered items, mined blocks, mob kills, crafts, catches, minutes played and votes. Every
 contribution from every player fills the same progress bar. When a stage completes, its **actions** run: a world unlocks,

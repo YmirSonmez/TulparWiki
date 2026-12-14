@@ -5,6 +5,8 @@ description: Economy, market, homes, warps, random teleport, kits, vouchers, giv
 
 # Tulpar Essentials
 
+![Tulpar Essentials](/market/essentials/banner.png)
+
 Tulpar Essentials gives a server the everyday features in one plugin: balances and a market, homes, warps, random
 teleport, teleport requests, kits, vouchers, giveaways, holograms and NPCs, and more. Each module can be switched off
 on its own, each command can be renamed or turned off, and every player-facing message is a file you can translate.

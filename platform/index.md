@@ -5,6 +5,8 @@ description: The free base every Tulpar plugin runs on - languages, menus, staff
 
 # Tulpar Platform
 
+![Tulpar Platform](/market/bootstrap/banner.png)
+
 TulparBootstrap is the free base of the Tulpar plugins. It carries the shared code (TulparCore) for every plugin on
 the server and runs the services they share: languages and the translation panel, menus and dialogs, staff alerts with
 Discord delivery, teleports, the server's brand, and an optional Redis network between servers.

@@ -5,6 +5,8 @@ description: Player warps inside each player's own claim, with entry fees, a ban
 
 # Player Warps
 
+![Player Warps](/market/playerwarps/banner.png)
+
 Tulpar Player Warps lets every player open a warp inside a claim they own. A warp is a teleport point other players can
 visit. The owner can set an entry fee, lock it with a paid upkeep, add a description and an icon, and file it under a
 kind (for example Build, XP or Market). Each warp has its own **bank** that collects the visit fees.

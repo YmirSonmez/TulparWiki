@@ -5,6 +5,8 @@ description: The world manager for every extra world on your server. Create, imp
 
 # Tulpar Verse
 
+![Tulpar Verse](/market/verse/banner.png)
+
 Tulpar Verse is the world manager for everything beyond your main world. Each extra world is one file in
 `plugins/TulparVerse/worlds/`. The file holds the environment, terrain, seed, difficulty, PvP, border, fixed time and
 weather, spawn point, mob spawning and game rules. Commands and menus write that file, and you can edit it by hand

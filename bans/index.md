@@ -6,6 +6,8 @@ order: 0
 
 # Tulpar Bans
 
+![Tulpar Bans](/market/bans/banner.png)
+
 Tulpar Bans issues and enforces punishments across your whole network. A ban, mute, kick or warning is written to one
 shared database, and with Redis every server learns about it at once. A banned player is kicked from any server they are
 online on, and a mute applies everywhere. Chat filter violations can climb an escalation ladder on their own, and hard
