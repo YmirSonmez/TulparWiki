@@ -28,13 +28,13 @@ and run `/verse reload`.
 
 - Paper 26.3 – 26.4
 - Java 25
-- TulparBootstrap (required)
+- TulparBootstrap (required; included in the download)
 - Optional: TulparEssentials, TulparMilestones, any world generator plugin you name in a world file
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Verse.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Verse and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Check `plugins/TulparVerse/` for `config.yml`, `messages.yml`, `commands.yml`, `worlds/`, `templates/` and `menus/`.
 
 ## First five minutes

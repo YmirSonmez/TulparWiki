@@ -23,12 +23,12 @@ Tulpar HUD is the one plugin that writes a player's screen: the tab list header 
 ## Requirements
 
 - Paper 26.3 – 26.4 (Folia: declared in `plugin.yml`), Java 25.
-- TulparBootstrap (free platform) and PacketEvents.
+- TulparBootstrap (included in the download) and PacketEvents.
 - Optional: PlaceholderAPI, Vault, LuckPerms, TulparCosmetic, TulparDuels, PvpSeason.
 
 ## Installation
 
-1. Put TulparBootstrap, PacketEvents and TulparHud in `plugins/`.
+1. Put every jar from the download into `plugins/` (TulparBootstrap is included). Also install PacketEvents.
 2. Start the server once. Files are created under `plugins/TulparHud/`.
 3. Install the PlaceholderAPI expansions the default files use (`Player`, `Server`, `Vault`, `LuckPerms`), or remove those lines.
 

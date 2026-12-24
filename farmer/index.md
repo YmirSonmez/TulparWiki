@@ -24,13 +24,13 @@ Features:
 ## Requirements
 
 - Paper 26.3 – 26.4, Java 25
-- TulparBootstrap (free)
+- TulparBootstrap (required; included in the download)
 - GriefPrevention (the claims the farmer is placed in)
 - Optional: Vault (buying farmers and paid upgrades), TulparEssentials (the server shop that buys the items), WorldGuard
 
 ## Installation
 
-1. Download TulparBootstrap and TulparFarmer and put both jars in `plugins/`.
+1. Download Tulpar Farmer and put every jar from the download into `plugins/` (TulparBootstrap is included).
 2. Start the server once. Config files appear in `plugins/TulparFarmer/`.
 3. Set `buyPrice` and `upgradeEconomy` in `config.yml` if you sell farmers.
 

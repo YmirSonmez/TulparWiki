@@ -15,8 +15,9 @@ On Paper 26.4 the `bukkit.yml` and `spigot.yml` settings were merged into Paper'
 
 ## Steps
 
-1. Download `TulparBootstrap` and put the jar in `plugins/`.
-2. Put in the other Tulpar plugins you want.
+1. Put every jar from your Tulpar download into `plugins/`. `TulparBootstrap` is included in every product download, so
+   there is no separate download.
+2. If you own several Tulpar plugins, add their jars too. Keep one copy of each jar, the newest one.
 3. Start the server once. The platform creates its files under `plugins/TulparBootstrap/`.
 4. If an old `TulparCorePlugin` or `TulparNetwork` jar is still in `plugins/`, stop the server, delete it and start again.
    The platform logs a severe line while both are present.

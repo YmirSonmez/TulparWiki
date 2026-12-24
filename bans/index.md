@@ -18,15 +18,15 @@ Every message, menu and command name is a file. Turkish and English ship in the 
 ## Requirements
 
 - Paper 26.3 – 26.4 or Folia, Java 25
-- TulparBootstrap (required, free)
+- TulparBootstrap (required; included in the download)
 - Redis through TulparBootstrap's `network.yml` (optional; live sync between servers)
 - TulparModeration (optional): its chat filters and reports issue real Bans punishments
 - TulparEssentials (optional): staff and Discord notifications
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Bans.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Bans and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Edit `plugins/TulparBans/database.yml` if you want MySQL or MariaDB. SQLite works out of the box.
 4. For multi-server networks, enable Redis in `plugins/TulparBootstrap/network.yml`.
 5. Run `/tulparbans reload` after a config change.

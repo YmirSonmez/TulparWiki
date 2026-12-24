@@ -25,13 +25,13 @@ more spawners and the reward grows with it.
 ## Requirements
 
 - Paper 26.3 – 26.4 (Folia supported), Java 25
-- TulparBootstrap (free platform), required
+- TulparBootstrap (required; included in the download)
 - Optional: GriefPrevention (claims), Nexo (custom items), TulparEssentials (AFK check), TulparFarmer (drops into a claim's farmer)
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Spawner.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Spawner and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Review `plugins/TulparSpawner/config.yml` (mode, spawn cycle, limits) and `loottables/` before players join.
 
 ## First five minutes

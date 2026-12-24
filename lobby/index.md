@@ -28,7 +28,7 @@ What it gives you:
 
 - Paper 26.3 – 26.4
 - Java 25
-- TulparBootstrap (required)
+- TulparBootstrap (required; included in the download)
 - Velocity as the proxy, with the lobbies and game servers listed in `velocity.toml`
 - Redis, for live player counts across servers (without it the selector shows only the lobby itself)
 - Optional: TulparEssentials (spawn teleport on join, NPCs, holograms, `/preferences`), TulparHud (sidebar and tab),
@@ -36,7 +36,7 @@ What it gives you:
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Lobby. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Lobby and put every jar from the download into `plugins/` (TulparBootstrap is included). Start the server once.
 2. On every server of the network, set `serverId` and enable Redis in `plugins/TulparBootstrap/network.yml`:
 
    ```yaml

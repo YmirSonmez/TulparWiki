@@ -27,7 +27,7 @@ kind (for example Build, XP or Market). Each warp has its own **bank** that coll
 ## Requirements
 
 - Paper 26.3 – 26.4 and Java 25.
-- **TulparBootstrap** (free, in the download).
+- **TulparBootstrap** (required; included in the download).
 - **GriefPrevention**: the claim plugin warps are bound to. Without it warps can't be opened, unless `claim.required`
   is set to `false`.
 - Optional: Vault, CoinsEngine or ExcellentEconomy for money (the `economy` key picks one), WorldGuard for the deny flag.
@@ -35,7 +35,7 @@ kind (for example Build, XP or Market). Each warp has its own **bank** that coll
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Player Warps and put both jars in `plugins/`.
+1. Download Tulpar Player Warps and put every jar from the download into `plugins/` (TulparBootstrap is included).
 2. Install GriefPrevention if it is not already there.
 3. Start the server once. Edit `plugins/TulparPlayerWarps/config.yml` if you want fees, limits or a different economy.
 4. Restart or run the platform reload.

@@ -31,7 +31,7 @@ Players open `/vip` to see their own package and every tier's perks and gift.
 
 - Paper 26.3 – 26.4
 - Java 25
-- TulparBootstrap (free platform, hard dependency)
+- TulparBootstrap (hard dependency; included in the download)
 - LuckPerms (ranks and VIP packages are LuckPerms groups; without it they are unavailable)
 - Optional: Vault + any economy plugin (money requirements), PlaceholderAPI (playtime and balance placeholders), SuperiorSkyblock2 (rank reset on island leave)
 
@@ -39,9 +39,9 @@ Folia is marked as supported in the plugin file. Use Paper 26.3 – 26.4 as the 
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Rankup.
+1. Download Tulpar Rankup (TulparBootstrap is included).
 2. Install LuckPerms and create a track named `rankup`. Its groups are your ranks, in order.
-3. Put the jars in `plugins/` and start the server once.
+3. Put every jar from the download into `plugins/` and start the server once.
 4. The default ladder is written to `plugins/TulparRankup/modules/rankup/config.yml`. Change it there, or use the in-game editor.
 5. Run `/rankup reload` after you edit a file.
 

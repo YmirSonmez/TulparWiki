@@ -28,16 +28,16 @@ removed. Each koth is either a **capture** (hold the zone alone for a set time) 
 
 - Paper 26.3 – 26.4
 - Java 25
-- TulparBootstrap (free platform, hard dependency)
-- TulparArena (free, included in the download; hard dependency: it builds the arenas)
+- TulparBootstrap (hard dependency; included in the download)
+- TulparArena (included in the download; hard dependency: it builds the arenas)
 - Optional: Vault + any economy plugin (money prizes), PlaceholderAPI (placeholders)
 
 Folia is not supported; use Paper.
 
 ## Installation
 
-1. Download TulparBootstrap, TulparArena and Tulpar Koth.
-2. Put the three jars in `plugins/` and start the server once.
+1. Download Tulpar Koth and put every jar from the download into `plugins/` (TulparBootstrap and TulparArena are included).
+2. Start the server once.
 3. The default koths `kap` (capture, Friday 20:00) and `puan` (score, Wednesday 20:00) are created in `plugins/TulparKoth/koths.yml`.
 4. Run `/koth list` to see the next starts.
 

@@ -9,7 +9,7 @@ order: 10
 ## Nothing happens when I type /duel, or the plugin does not load
 
 Tulpar Duels needs **TulparBootstrap** and **TulparArena** in `plugins/` next to it. Without them the server log names the
-missing dependency. Put all three jars in `plugins/`, restart, and check the first lines of the log for
+missing dependency. Put every jar from the download in `plugins/`, restart, and check the first lines of the log for
 `TulparDuels module enabled`.
 
 ## Does it run on Folia?

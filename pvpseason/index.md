@@ -15,13 +15,13 @@ message, menu, kit, mode and event is a file you can edit. Turkish and English s
 ## Requirements
 
 - Paper 26.3 – 26.4 with Java 25. Folia is not supported: mode worlds are created at runtime.
-- **TulparBootstrap** (free platform, required).
+- **TulparBootstrap** (required; included in the same download).
 - **TulparArena** (engine, required; included in the same download).
 - Optional: TulparEssentials (AFK handling, spawn, chat), PlaceholderAPI (placeholders), TulparHud (sidebar, tab and name tags).
 
 ## Installation
 
-1. Put TulparBootstrap, TulparArena and Tulpar PvP Season in `plugins/`.
+1. Put every jar from the download into `plugins/` (TulparBootstrap and TulparArena are included).
 2. Start the server once. The plugin generates a world for each mode on first start.
 3. To change anything, edit the files in `plugins/TulparPvpSeason/` (see [configuration](./configuration)) and run `/pvpadmin reload`.
 

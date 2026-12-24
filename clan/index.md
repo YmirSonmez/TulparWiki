@@ -14,15 +14,15 @@ play a playoff for the season title.
 ## Requirements
 
 - Paper 26.3 – 26.4, Java 25 (Folia supported)
-- **TulparBootstrap** (required, free platform)
+- **TulparBootstrap** (required; included in the download)
 - **Vault** (optional): the clan bank and upgrades use your economy plugin through Vault
-- **TulparArena** (optional): needed only for clan wars
+- **TulparArena** (optional; included in the download): needed only for clan wars
 - **PlaceholderAPI** (optional): the `%tulparclan_...%` placeholders
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Clan (and TulparArena if you want wars).
-2. Put the jars in `plugins/` and start the server once.
+1. Download Tulpar Clan and put every jar from the download into `plugins/` (TulparBootstrap and TulparArena are included).
+2. Start the server once.
 3. To use wars, open `plugins/TulparClan/modules/war/config.yml`, set `enabled: true`, and check the war days.
 
 ## First 5 minutes

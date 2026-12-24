@@ -15,13 +15,13 @@ starts by itself, taken from your profile files.
 ## Requirements
 
 - Paper 26.3 – 26.4 (Folia supported), Java 25
-- TulparBootstrap (free platform plugin)
+- TulparBootstrap (required; included in the download)
 - A database configured in `plugins/TulparDelivery/database.yml`. Without a database the module does not start.
 - Optional: Vault + any economy plugin (money rewards), PlaceholderAPI (placeholders), AuthMe (offline rewards after login)
 
 ## Installation
 
-1. Put TulparBootstrap and TulparDelivery in `plugins/`.
+1. Put every jar from the download into `plugins/` (TulparBootstrap is included).
 2. Check `plugins/TulparDelivery/database.yml`.
 3. Start the server once. Two example profiles are written to `plugins/TulparDelivery/profiles/`: `tarim.yml`
    (farming) and `maden.yml` (mining).

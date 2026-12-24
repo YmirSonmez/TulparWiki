@@ -24,7 +24,7 @@ last item twice. Money and items are written through a ledger, and bids and orde
 ## Requirements
 
 - Paper 26.3 – 26.4 (Folia supported), Java 25
-- TulparBootstrap (platform)
+- TulparBootstrap (required; included in the download)
 - TulparEssentials
 - Optional economies: Vault, PlayerPoints, CoinsEngine, ExcellentEconomy
 - Optional build checks: WorldGuard, GriefPrevention
@@ -32,7 +32,7 @@ last item twice. Money and items are written through a ledger, and bids and orde
 
 ## Installation
 
-1. Put TulparBootstrap, TulparEssentials and TulparPlayerShop in `plugins/`.
+1. Put every jar from the download into `plugins/` (TulparBootstrap is included). Also install Tulpar Essentials (sold separately).
 2. Start the server once. The plugin creates `plugins/TulparPlayerShop/` with `config.yml`, `messages.yml`, `commands.yml`,
    `appearance.yml`, `teleport.yml`, `notifications.yml`, `menus/` and `dialogs/`.
 3. Set up the database, then restart.

@@ -28,12 +28,12 @@ placed in your world.
 
 - Paper 26.3 – 26.4 (Folia supported)
 - Java 25
-- TulparBootstrap (free, required)
+- TulparBootstrap (required; included in the download)
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Envoys.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Envoys and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Edit `plugins/TulparEnvoys/modules/envoy/config.yml` if you want to change the timings, drop area or tiers.
 
 ## First 5 minutes

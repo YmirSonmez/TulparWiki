@@ -61,15 +61,15 @@ opens the main menu.
 
 - Paper 26.3 – 26.4 (Folia is supported)
 - Java 25
-- TulparBootstrap (required, free)
+- TulparBootstrap (required; included in the download)
 - TulparArena (required; it is in the same download)
 - Optional: Vault + any economy plugin (money bets), PlaceholderAPI (`%tulparduels_...%`), FastAsyncWorldEdit (off-thread arena builds),
   TulparHud (match sidebar and tab)
 
 ## Installation
 
-1. Download TulparBootstrap, TulparArena and Tulpar Duels.
-2. Put the three jars in `plugins/` and start the server once.
+1. Download Tulpar Duels and put every jar from the download into `plugins/` (TulparBootstrap and TulparArena are included).
+2. Start the server once.
 3. Type `/duel` in game to open the main menu.
 4. Optional: install Vault and any economy plugin for money bets, or FastAsyncWorldEdit for off-thread arena builds.
 

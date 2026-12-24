@@ -28,13 +28,13 @@ stage are rewarded.
 ## Requirements
 
 - Paper 26.3 – 26.4 (Folia supported), Java 25
-- **TulparBootstrap** (required, free)
+- **TulparBootstrap** (required; included in the download)
 - Optional: **Votifier** (vote objectives), **Vault** (money donations), **TulparEssentials** (station NPCs),
   **PlaceholderAPI** (placeholders)
 
 ## Installation
 
-1. Put TulparBootstrap and Tulpar Milestones in `plugins/`.
+1. Put every jar from the download into `plugins/` (TulparBootstrap is included).
 2. Start the server once. A sample chain `chains/nether-yolu.yml` is written.
 3. Check the console for `1 chain(s) loaded`.
 

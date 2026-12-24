@@ -14,14 +14,14 @@ on its own, each command can be renamed or turned off, and every player-facing m
 ## Requirements
 
 - Paper 26.3 – 26.4, Java 25 (Folia supported)
-- TulparBootstrap (required, free)
-- Optional: Vault, PlaceholderAPI, TulparArena (warp arena, generated arenas), WorldGuard (locked zones, RTP avoid
+- TulparBootstrap (required; included in the download)
+- Optional: Vault, PlaceholderAPI, TulparArena (included in the download; warp arena, generated arenas), WorldGuard (locked zones, RTP avoid
   regions), GriefPrevention (RTP avoids claims), TulparHud (sidebars and boss bars)
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Essentials.
-2. Put both jars in `plugins/`, start the server once.
+1. Download Tulpar Essentials and put every jar from the download into `plugins/` (TulparBootstrap and TulparArena are included).
+2. Start the server once.
 3. Stop the server, check `plugins/TulparEssentials/config.yml`, start it again.
 
 ## First 5 minutes

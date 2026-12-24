@@ -20,17 +20,18 @@ when the match ends.
 - **Spectators:** free camera, a view behind a participant, or a participant's eyes.
 - **Edit tools:** spawns, named points, regions and tags, placed by hand in a temporary instance.
 
-Tulpar Duels, Tulpar Koth and Tulpar PvpSeason need this engine and include it in their downloads.
+Tulpar Duels, Tulpar Koth and Tulpar PvpSeason need this engine; Tulpar Clan and Tulpar Essentials can use it. It is
+included in the downloads of all five, so there is no separate download.
 
 ## Requirements
 
 - Paper 26.3 – 26.4 (Folia supported), Java 25
-- TulparBootstrap (free platform)
+- TulparBootstrap (free platform; included in the same download)
 - WorldEdit or FAWE, only if you use `/arena capture`
 
 ## Installation
 
-1. Put TulparBootstrap and TulparArena in `plugins/`.
+1. Put every jar from the download of your Tulpar plugin into `plugins/` (TulparBootstrap and TulparArena are included).
 2. Start the server once. The engine creates `plugins/TulparArena/`.
 3. Run `/arena design`, generate an arena, and save it.
 4. Check the pool with `/arena pool status <template>`.

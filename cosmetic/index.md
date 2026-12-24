@@ -22,14 +22,14 @@ and glow. In each slot a player picks one option from a menu, and the choice sho
 
 - Paper 26.3 – 26.4 (Folia supported)
 - Java 25
-- TulparBootstrap (free platform, required)
+- TulparBootstrap (required; included in the download)
 - Optional: Vault and an economy (paid options), LuckPerms (permission options and rank refresh), PlaceholderAPI,
   PacketEvents (item links in every chat channel), TulparEssentials (chat format), TulparHud (glow layer)
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Cosmetic.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Cosmetic and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Restart after changing `plugins/TulparCosmetic/config.yml`, or run `/cosmetic reload`.
 
 ## First 5 minutes

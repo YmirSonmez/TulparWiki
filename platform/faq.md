@@ -7,7 +7,7 @@ order: 10
 # FAQ
 
 **Do I need TulparBootstrap for every Tulpar plugin?**
-Yes. Every Tulpar plugin depends on it and will not start without it. It is free.
+Yes. Every Tulpar plugin depends on it and will not start without it. It is free and included in every product download.
 
 **Which versions are supported?**
 Paper 26.3 – 26.4 with Java 25. Older 1.21.x versions and Folia are not supported.

@@ -25,14 +25,14 @@ rod, record every species in the catalog, and join tournaments that run on a sch
 
 - Paper 26.3 – 26.4 (Folia supported)
 - Java 25
-- TulparBootstrap (required, free)
+- TulparBootstrap (required; included in the download)
 - A database: scores, the catalog and the tournament history are stored in it
 - Optional: Vault (rod prices and money prizes), PlaceholderAPI, Floodgate (simpler Bedrock view), TulparEssentials (shop sale of fish)
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Fishing.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Fishing and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Set the database in the TulparBootstrap config. The plugin will not open without one.
 4. Restart the server.
 

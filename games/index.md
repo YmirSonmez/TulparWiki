@@ -26,13 +26,13 @@ bet is checked against the player's balance and the configured limits before any
 ## Requirements
 
 - Paper 26.3 – 26.4 with Java 25 (Folia supported)
-- TulparBootstrap (required platform plugin)
+- TulparBootstrap (required; included in the download)
 - Optional economy: Vault, or CoinsEngine currencies by id
 
 ## Installation
 
-1. Download TulparBootstrap and Tulpar Games.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Games and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Optional: connect an economy (any economy plugin through Vault, or CoinsEngine), then restart.
 
 ## First 5 minutes

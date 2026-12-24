@@ -16,13 +16,13 @@ Progress is stored on the item itself. There is no database table to set up.
 
 - Paper 26.3 – 26.4 (Folia supported, `folia-supported: true`)
 - Java 25
-- TulparBootstrap (required, free)
+- TulparBootstrap (required; included in the download)
 - Optional: AuraSkills (tier gates by skill level, skill XP rewards), PacketEvents (progress lines drawn into item packets), WorldGuard (region flags)
 
 ## Installation
 
-1. Download TulparBootstrap and this plugin.
-2. Put both jars in `plugins/` and start the server once.
+1. Download Tulpar Upgradable Tools and put every jar from the download into `plugins/` (TulparBootstrap is included).
+2. Start the server once.
 3. Check the console for errors. `/mastery admin doctor` reports problems in groups and abilities.
 
 ## First 5 minutes

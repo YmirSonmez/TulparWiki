@@ -11,7 +11,8 @@ TulparBootstrap is the free base of the Tulpar plugins. It carries the shared co
 the server and runs the services they share: languages and the translation panel, menus and dialogs, staff alerts with
 Discord delivery, teleports, the server's brand, and an optional Redis network between servers.
 
-Every Tulpar plugin needs it. Install it once, and any Tulpar plugin you add works with it.
+Every Tulpar plugin needs it, and every product download includes it. Install it once, and any Tulpar plugin you add
+works with it.
 
 ## Features
 
