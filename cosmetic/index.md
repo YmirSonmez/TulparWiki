@@ -20,7 +20,7 @@ and glow. In each slot a player picks one option from a menu, and the choice sho
 
 ## Requirements
 
-- Paper 26.3 (Folia supported)
+- Paper 26.3 – 26.4 (Folia supported)
 - Java 25
 - TulparBootstrap (free platform, required)
 - Optional: Vault and an economy (paid options), LuckPerms (permission options and rank refresh), PlaceholderAPI,

@@ -1,6 +1,6 @@
 ---
 title: Tulpar Duels
-description: Crash-safe 1v1 to 3v3 duels with generated arenas, ranked ELO queues, bets, parties and statistics for Paper 26.3 and Folia.
+description: Crash-safe 1v1 to 3v3 duels with generated arenas, ranked ELO queues, bets, parties and statistics for Paper 26.3 – 26.4 and Folia.
 ---
 
 # Tulpar Duels
@@ -59,7 +59,7 @@ opens the main menu.
 
 ## Requirements
 
-- Paper 26.3 (Folia is supported)
+- Paper 26.3 – 26.4 (Folia is supported)
 - Java 25
 - TulparBootstrap (required, free)
 - TulparArena (required; it is in the same download)

@@ -26,7 +26,7 @@ kind (for example Build, XP or Market). Each warp has its own **bank** that coll
 
 ## Requirements
 
-- Paper 26.3 and Java 25.
+- Paper 26.3 – 26.4 and Java 25.
 - **TulparBootstrap** (free, in the download).
 - **GriefPrevention**: the claim plugin warps are bound to. Without it warps can't be opened, unless `claim.required`
   is set to `false`.

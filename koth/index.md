@@ -26,7 +26,7 @@ removed. Each koth is either a **capture** (hold the zone alone for a set time) 
 
 ## Requirements
 
-- Paper 26.3
+- Paper 26.3 – 26.4
 - Java 25
 - TulparBootstrap (free platform, hard dependency)
 - TulparArena (free, included in the download; hard dependency: it builds the arenas)

@@ -23,7 +23,7 @@ rod, record every species in the catalog, and join tournaments that run on a sch
 
 ## Requirements
 
-- Paper 26.3 (Folia supported)
+- Paper 26.3 – 26.4 (Folia supported)
 - Java 25
 - TulparBootstrap (required, free)
 - A database: scores, the catalog and the tournament history are stored in it

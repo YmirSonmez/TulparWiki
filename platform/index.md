@@ -25,7 +25,7 @@ Every Tulpar plugin needs it. Install it once, and any Tulpar plugin you add wor
 
 ## Requirements
 
-- Paper 26.3
+- Paper 26.3 – 26.4
 - Java 25
 - Nothing else. Other plugins are found when installed (Vault, WorldGuard, PlaceholderAPI and others). See [hooks](./hooks).
 

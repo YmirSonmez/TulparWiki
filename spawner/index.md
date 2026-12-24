@@ -24,7 +24,7 @@ more spawners and the reward grows with it.
 
 ## Requirements
 
-- Paper 26.3 (Folia supported), Java 25
+- Paper 26.3 – 26.4 (Folia supported), Java 25
 - TulparBootstrap (free platform), required
 - Optional: GriefPrevention (claims), Nexo (custom items), TulparEssentials (AFK check), TulparFarmer (drops into a claim's farmer)
 

@@ -22,7 +22,7 @@ opens from a menu, and every message and menu is a file you can edit.
 
 ## Requirements
 
-- Paper 26.3 (Folia is not supported)
+- Paper 26.3 – 26.4 (Folia is not supported)
 - Java 25
 - TulparBootstrap (required, free platform)
 - Optional: TulparBans, TulparEssentials, PlaceholderAPI, AuraSkills

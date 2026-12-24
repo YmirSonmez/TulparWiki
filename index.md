@@ -3,7 +3,7 @@ layout: home
 hero:
   name: Tulpar Plugins
   text: Documentation
-  tagline: Paper 26.3 and Folia plugins. Turkish and English built in, every command renameable, network ready.
+  tagline: Paper 26.3 – 26.4 and Folia plugins. Turkish and English built in, every command renameable, network ready.
   actions:
     - theme: brand
       text: Start with the platform

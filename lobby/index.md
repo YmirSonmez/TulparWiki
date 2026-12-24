@@ -26,7 +26,7 @@ What it gives you:
 
 ## Requirements
 
-- Paper 26.3
+- Paper 26.3 – 26.4
 - Java 25
 - TulparBootstrap (required)
 - Velocity as the proxy, with the lobbies and game servers listed in `velocity.toml`

@@ -27,7 +27,7 @@ stage are rewarded.
 
 ## Requirements
 
-- Paper 26.3 (Folia supported), Java 25
+- Paper 26.3 – 26.4 (Folia supported), Java 25
 - **TulparBootstrap** (required, free)
 - Optional: **Votifier** (vote objectives), **Vault** (money donations), **TulparEssentials** (station NPCs),
   **PlaceholderAPI** (placeholders)

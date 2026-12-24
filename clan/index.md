@@ -1,6 +1,6 @@
 ---
 title: Clan
-description: Clans with a bank, homes, alliances, a monthly war league and a season playoff for Paper 26.3.
+description: Clans with a bank, homes, alliances, a monthly war league and a season playoff for Paper 26.3 – 26.4.
 ---
 
 # Clan
@@ -13,7 +13,7 @@ play a playoff for the season title.
 
 ## Requirements
 
-- Paper 26.3, Java 25 (Folia supported)
+- Paper 26.3 – 26.4, Java 25 (Folia supported)
 - **TulparBootstrap** (required, free platform)
 - **Vault** (optional): the clan bank and upgrades use your economy plugin through Vault
 - **TulparArena** (optional): needed only for clan wars

@@ -1,6 +1,6 @@
 ---
 title: Tulpar PvP Season
-description: Fast PvP season server in one plugin - generated mode worlds, balanced random kits, live events and a points season, for Paper 26.3.
+description: Fast PvP season server in one plugin - generated mode worlds, balanced random kits, live events and a points season, for Paper 26.3 – 26.4.
 ---
 
 # Tulpar PvP Season
@@ -14,7 +14,7 @@ message, menu, kit, mode and event is a file you can edit. Turkish and English s
 
 ## Requirements
 
-- Paper 26.3 with Java 25. Folia is not supported: mode worlds are created at runtime.
+- Paper 26.3 – 26.4 with Java 25. Folia is not supported: mode worlds are created at runtime.
 - **TulparBootstrap** (free platform, required).
 - **TulparArena** (engine, required; included in the same download).
 - Optional: TulparEssentials (AFK handling, spawn, chat), PlaceholderAPI (placeholders), TulparHud (sidebar, tab and name tags).

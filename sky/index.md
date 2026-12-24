@@ -11,7 +11,7 @@ module with its own config, and any module can be switched off.
 
 ## Requirements
 
-- Paper 26.3, Java 25 (Folia is declared in `plugin.yml`)
+- Paper 26.3 – 26.4, Java 25 (Folia is declared in `plugin.yml`)
 - TulparBootstrap (required, free)
 - SuperiorSkyblock2 (soft dependency): needed by fly (by default), lava, reveal, worth and ad warps
 - A database (SQLite, MySQL or MariaDB through TulparBootstrap): needed by fly and ads

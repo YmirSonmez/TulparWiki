@@ -10,7 +10,7 @@ order: 10
 Yes. Every Tulpar plugin depends on it and will not start without it. It is free.
 
 **Which versions are supported?**
-Paper 26.3 with Java 25. Older 1.21.x versions and Folia are not supported.
+Paper 26.3 – 26.4 with Java 25. Older 1.21.x versions and Folia are not supported.
 
 **The log says an old TulparCorePlugin or TulparNetwork jar is still installed.**
 Stop the server, delete that jar and start again. Both jars run the same features, so keeping them causes double work.

@@ -6,7 +6,7 @@ order: 90
 
 # FAQ
 
-**Does it run on Folia?** Yes. It is declared Folia-supported and runs on Paper 26.3.
+**Does it run on Folia?** Yes. It is declared Folia-supported and runs on Paper 26.3 – 26.4.
 
 **Clan wars do not start.** Check that TulparArena is installed and enabled, that `modules/war/config.yml` has `enabled: true`,
 and that the clans have enough members to be in the league. New clans join the list on war night.

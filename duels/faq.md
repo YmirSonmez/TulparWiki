@@ -14,7 +14,7 @@ missing dependency. Put all three jars in `plugins/`, restart, and check the fir
 
 ## Does it run on Folia?
 
-Yes. The plugin declares Folia support, and Paper 26.3 is the supported version. Java 25 is required.
+Yes. The plugin declares Folia support, and Paper 26.3 – 26.4 is the supported version. Java 25 is required.
 
 ## I changed a file but nothing changed
 

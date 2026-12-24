@@ -1,6 +1,6 @@
 ---
 title: Tulpar Upgradable Tools
-description: Tool mastery for Paper 26.3 - tools, weapons and armour climb tiers through quests, materials and branch choices.
+description: Tool mastery for Paper 26.3 – 26.4 - tools, weapons and armour climb tiers through quests, materials and branch choices.
 order: 1
 ---
 
@@ -14,7 +14,7 @@ Progress is stored on the item itself. There is no database table to set up.
 
 ## Requirements
 
-- Paper 26.3 (Folia supported, `folia-supported: true`)
+- Paper 26.3 – 26.4 (Folia supported, `folia-supported: true`)
 - Java 25
 - TulparBootstrap (required, free)
 - Optional: AuraSkills (tier gates by skill level, skill XP rewards), PacketEvents (progress lines drawn into item packets), WorldGuard (region flags)

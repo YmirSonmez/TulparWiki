@@ -6,9 +6,9 @@ order: 7
 
 # FAQ
 
-**The plugin does not load.** Check that TulparBootstrap is in `plugins/` and that the server runs Paper 26.3 on Java 25.
+**The plugin does not load.** Check that TulparBootstrap is in `plugins/` and that the server runs Paper 26.3 – 26.4 on Java 25.
 
-**Does it run on Folia?** No. Paper 26.3 only.
+**Does it run on Folia?** No. Paper 26.3 – 26.4 only.
 
 **A staff member sees nothing in `/sc` from another server.** Check that `plugins/TulparBootstrap/network.yml` has
 Redis enabled on both servers and that each server has its own `serverName`. Without the shared connection, staff chat

@@ -26,7 +26,7 @@ placed in your world.
 
 ## Requirements
 
-- Paper 26.3 (Folia supported)
+- Paper 26.3 – 26.4 (Folia supported)
 - Java 25
 - TulparBootstrap (free, required)
 

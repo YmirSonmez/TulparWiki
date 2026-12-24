@@ -1,6 +1,6 @@
 ---
 title: Tulpar Games
-description: Chat games, a daily jackpot, coin flips, dice duels and a slot machine for Paper 26.3, all set up through menus and files.
+description: Chat games, a daily jackpot, coin flips, dice duels and a slot machine for Paper 26.3 – 26.4, all set up through menus and files.
 ---
 
 # Tulpar Games
@@ -25,7 +25,7 @@ bet is checked against the player's balance and the configured limits before any
 
 ## Requirements
 
-- Paper 26.3 with Java 25 (Folia supported)
+- Paper 26.3 – 26.4 with Java 25 (Folia supported)
 - TulparBootstrap (required platform plugin)
 - Optional economy: Vault, or CoinsEngine currencies by id
 

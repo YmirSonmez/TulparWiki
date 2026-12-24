@@ -1,6 +1,6 @@
 ---
 title: Tulpar Bans
-description: Network-wide bans, mutes and warnings that reach every server, with escalation ladders and community trials for Paper 26.3 and Folia.
+description: Network-wide bans, mutes and warnings that reach every server, with escalation ladders and community trials for Paper 26.3 – 26.4 and Folia.
 order: 0
 ---
 
@@ -17,7 +17,7 @@ Every message, menu and command name is a file. Turkish and English ship in the 
 
 ## Requirements
 
-- Paper 26.3 or Folia, Java 25
+- Paper 26.3 – 26.4 or Folia, Java 25
 - TulparBootstrap (required, free)
 - Redis through TulparBootstrap's `network.yml` (optional; live sync between servers)
 - TulparModeration (optional): its chat filters and reports issue real Bans punishments

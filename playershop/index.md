@@ -1,6 +1,6 @@
 ---
 title: Player Shop
-description: Physical player shops, the Global Bazaar, timed auctions, buy orders and ads for Paper 26.3.
+description: Physical player shops, the Global Bazaar, timed auctions, buy orders and ads for Paper 26.3 – 26.4.
 ---
 
 # Player Shop
@@ -23,7 +23,7 @@ last item twice. Money and items are written through a ledger, and bids and orde
 
 ## Requirements
 
-- Paper 26.3 (Folia supported), Java 25
+- Paper 26.3 – 26.4 (Folia supported), Java 25
 - TulparBootstrap (platform)
 - TulparEssentials
 - Optional economies: Vault, PlayerPoints, CoinsEngine, ExcellentEconomy

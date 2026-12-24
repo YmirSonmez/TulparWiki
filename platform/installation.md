@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Install TulparBootstrap on a Paper 26.3 server and check that it runs.
+description: Install TulparBootstrap on a Paper 26.3 – 26.4 server and check that it runs.
 order: 2
 ---
 
@@ -8,8 +8,10 @@ order: 2
 
 ## Requirements
 
-- Paper 26.3 with Java 25
+- Paper 26.3 – 26.4 with Java 25
 - A server that is not Folia
+
+On Paper 26.4 the `bukkit.yml` and `spigot.yml` settings were merged into Paper's own config, and `/spigot reload` is gone. Edit Paper's own config instead of those files.
 
 ## Steps
 

@@ -49,4 +49,4 @@ Run `/rankup reload` after the change.
 
 ## Does it run on Folia?
 
-The plugin is marked Folia-supported and runs on Paper 26.3. Test your own setup before you rely on it.
+The plugin is marked Folia-supported and runs on Paper 26.3 – 26.4. Test your own setup before you rely on it.

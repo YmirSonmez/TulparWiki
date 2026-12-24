@@ -1,6 +1,6 @@
 ---
 title: TulparDelivery
-description: "Delivery seasons for Paper 26.3: players hand in items for points, climb category rankings and claim personal rewards. Seasons rotate by themselves."
+description: "Delivery seasons for Paper 26.3 – 26.4: players hand in items for points, climb category rankings and claim personal rewards. Seasons rotate by themselves."
 ---
 
 # TulparDelivery
@@ -14,7 +14,7 @@ starts by itself, taken from your profile files.
 
 ## Requirements
 
-- Paper 26.3 (Folia supported), Java 25
+- Paper 26.3 – 26.4 (Folia supported), Java 25
 - TulparBootstrap (free platform plugin)
 - A database configured in `plugins/TulparDelivery/database.yml`. Without a database the module does not start.
 - Optional: Vault + any economy plugin (money rewards), PlaceholderAPI (placeholders), AuthMe (offline rewards after login)

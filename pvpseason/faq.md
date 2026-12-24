@@ -8,12 +8,12 @@ order: 7
 
 ## The plugin does not load. What do I check?
 
-Paper 26.3 and Java 25 are required, and TulparBootstrap and TulparArena must be in `plugins/` with the plugin. The
+Paper 26.3 – 26.4 and Java 25 are required, and TulparBootstrap and TulparArena must be in `plugins/` with the plugin. The
 console prints the missing dependency by name.
 
 ## Folia?
 
-Not supported. Mode worlds are created at runtime, which Folia does not allow. Use Paper 26.3.
+Not supported. Mode worlds are created at runtime, which Folia does not allow. Use Paper 26.3 – 26.4.
 
 ## `/pvp` says the mode is closed.
 

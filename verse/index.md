@@ -26,7 +26,7 @@ and run `/verse reload`.
 
 ## Requirements
 
-- Paper 26.3
+- Paper 26.3 – 26.4
 - Java 25
 - TulparBootstrap (required)
 - Optional: TulparEssentials, TulparMilestones, any world generator plugin you name in a world file

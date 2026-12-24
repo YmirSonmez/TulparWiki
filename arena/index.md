@@ -24,7 +24,7 @@ Tulpar Duels, Tulpar Koth and Tulpar PvpSeason need this engine and include it i
 
 ## Requirements
 
-- Paper 26.3 (Folia supported), Java 25
+- Paper 26.3 – 26.4 (Folia supported), Java 25
 - TulparBootstrap (free platform)
 - WorldEdit or FAWE, only if you use `/arena capture`
 

@@ -1,6 +1,6 @@
 ---
 title: Tulpar HUD
-description: Tab list, sidebar, name tags, nameplates, per-viewer glow and boss bars from one writer, for Paper 26.3 and Folia.
+description: Tab list, sidebar, name tags, nameplates, per-viewer glow and boss bars from one writer, for Paper 26.3 – 26.4 and Folia.
 ---
 
 # Tulpar HUD
@@ -22,7 +22,7 @@ Tulpar HUD is the one plugin that writes a player's screen: the tab list header 
 
 ## Requirements
 
-- Paper 26.3 (Folia: declared in `plugin.yml`), Java 25.
+- Paper 26.3 – 26.4 (Folia: declared in `plugin.yml`), Java 25.
 - TulparBootstrap (free platform) and PacketEvents.
 - Optional: PlaceholderAPI, Vault, LuckPerms, TulparCosmetic, TulparDuels, PvpSeason.
 

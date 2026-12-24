@@ -23,7 +23,7 @@ Features:
 
 ## Requirements
 
-- Paper 26.3, Java 25
+- Paper 26.3 – 26.4, Java 25
 - TulparBootstrap (free)
 - GriefPrevention (the claims the farmer is placed in)
 - Optional: Vault (buying farmers and paid upgrades), TulparEssentials (the server shop that buys the items), WorldGuard

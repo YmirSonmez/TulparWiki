@@ -13,7 +13,7 @@ on its own, each command can be renamed or turned off, and every player-facing m
 
 ## Requirements
 
-- Paper 26.3, Java 25 (Folia supported)
+- Paper 26.3 – 26.4, Java 25 (Folia supported)
 - TulparBootstrap (required, free)
 - Optional: Vault, PlaceholderAPI, TulparArena (warp arena, generated arenas), WorldGuard (locked zones, RTP avoid
   regions), GriefPrevention (RTP avoids claims), TulparHud (sidebars and boss bars)
