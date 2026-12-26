@@ -26,7 +26,7 @@ With PacketEvents, lore is drawn into packets. Without it, lore is written into 
 Quests do not count: blocks you placed, spawner mobs (unless `countSpawnerMobs` is on), creative and spectator play, worlds in `disabledWorlds`, and damage above the target's remaining health. Check the region too: a WorldGuard flag can refuse mastery items.
 
 **I cannot upgrade.**
-Finish every quest of the tier and deposit every material. The menu shows what is missing. Some tiers also need a branch choice first, and AuraSkills tier gates need a skill level.
+Finish every quest of the tier and deposit every material. The menu shows what is missing. Some tiers also need a branch choice first, and TulparSkills tier gates need a skill level.
 
 **I cannot use my tool at an anvil or workstation.**
 Mastery tools follow the `itemRules` in `config.yml`. The chat message names the rule that refused the action. A locked tool cannot be used at workstations.

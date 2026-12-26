@@ -17,7 +17,7 @@ Progress is stored on the item itself. There is no database table to set up.
 - Paper 26.3 – 26.4 (Folia supported, `folia-supported: true`)
 - Java 25
 - TulparBootstrap (required; included in the download)
-- Optional: AuraSkills (tier gates by skill level, skill XP rewards), PacketEvents (progress lines drawn into item packets), WorldGuard (region flags)
+- Optional: TulparSkills (tier gates by skill level, skill XP rewards), PacketEvents (progress lines drawn into item packets), WorldGuard (region flags)
 
 ## Installation
 

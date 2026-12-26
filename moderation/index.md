@@ -25,7 +25,7 @@ opens from a menu, and every message and menu is a file you can edit.
 - Paper 26.3 – 26.4 (Folia is not supported)
 - Java 25
 - TulparBootstrap (required; included in the download)
-- Optional: TulparBans, TulparEssentials, PlaceholderAPI, AuraSkills
+- Optional: TulparBans, TulparEssentials, PlaceholderAPI, TulparSkills
 - The shared Redis connection in `plugins/TulparBootstrap/network.yml`, only for the cross-server features
 
 ## Installation
