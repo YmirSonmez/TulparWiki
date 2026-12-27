@@ -33,4 +33,7 @@ features:
   - title: Tulpar Signal (free)
     details: Point at something and your friends see a marker there. One jar, no platform needed.
     link: /signal/
+  - title: Tulpar XpVouchers (free)
+    details: Experience becomes an item to trade, store and redeem. One jar, no platform needed.
+    link: /xpvouchers/
 ---
