@@ -36,4 +36,7 @@ features:
   - title: Tulpar XpVouchers (free)
     details: Experience becomes an item to trade, store and redeem. One jar, no platform needed.
     link: /xpvouchers/
+  - title: Tulpar Farm Limits (free)
+    details: Limits on portal, piston and raid farms, and a list of the busiest places. One jar, no platform needed.
+    link: /farmlimits/
 ---
