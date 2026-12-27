@@ -24,4 +24,13 @@ features:
   - title: Tulpar Crumble (free)
     details: Blocks placed in a PvP zone crack and disappear. One jar, no platform needed.
     link: /crumble/
+  - title: Tulpar Stash (free)
+    details: One command sorts your items into the right chests around you. One jar, no platform needed.
+    link: /stash/
+  - title: Tulpar Graves (free)
+    details: Items wait in a grave after a death and go back to their slots. One jar, no platform needed.
+    link: /graves/
+  - title: Tulpar Signal (free)
+    details: Point at something and your friends see a marker there. One jar, no platform needed.
+    link: /signal/
 ---
