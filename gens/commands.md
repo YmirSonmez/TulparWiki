@@ -13,6 +13,7 @@ description: "Commands and permissions of Tulpar Gens."
 | `/gens top` | The ranking of the season | `tulpargens.use` |
 | `/gens give <player> <tier> [1-64]` | Gives generators | `tulpargens.admin` |
 | `/gens wand <player> [multiplier] [uses]` | Gives a sell wand; -1 uses: without end | `tulpargens.admin` |
+| `/gens boost <player> <speed\|sales> <multiplier> <minutes>` | Faster generators or better sales for a while | `tulpargens.admin` |
 | `/gens event start <event> [minutes]` | Starts an event; `/gens event stop` ends it | `tulpargens.admin` |
 | `/gens admin info <player>` | Generators, vault and prestige of a player | `tulpargens.admin` |
 | `/gens admin clear <player>` | Removes all generators of a player for good | `tulpargens.admin` |
@@ -25,6 +26,7 @@ description: "Commands and permissions of Tulpar Gens."
 | Permission | Default | Purpose |
 |---|---|---|
 | `tulpargens.use` | everyone | The menu, selling, bounties and the ranking |
+| `tulpargens.autosell` | none | A full vault is sold by itself; players can switch it off in the vault menu |
 | `tulpargens.admin` | op | Giving, events, reload, and opening or breaking the generators of others |
 | `tulpargens.slots.<n>` | none | How many generators may stand; the highest counts |
 | `tulpargens.sell.<x>` | none | Sale multiplier, for example `tulpargens.sell.1.5`; the highest counts |

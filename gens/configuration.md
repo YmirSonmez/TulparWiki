@@ -49,6 +49,7 @@ of a removed tier stand still until the tier is back.
 | `starter` | coal, 1 | The free generator, given once and after each prestige |
 | `speed` | 10 levels, 5% each | First level 10,000, each further one twice as much |
 | `vault.levels` | 1,000 to 50,000 | Six sizes with their prices |
+| `autoSellSeconds` | 60 | The shortest time between two automatic sales of a full vault (permission `tulpargens.autosell`); 0: off |
 | `hologram` | on, 8 blocks | The text above each generator; its lines are in `messages.yml`. No hologram plugin needed |
 | `wand` | 1.5x, 100 uses, 50,000 | The sell wand of the shop; `price: 0` takes it out |
 
@@ -57,10 +58,17 @@ of a removed tier stand still until the tier is back.
 | Key | Default | Meaning |
 |---|---|---|
 | `everyMinutes` | 60 | Minutes between two events; 0: only by hand |
+| `times`, `zone` | none | Times of day such as `["18:00", "21:30"]` at which an event starts instead |
 | `minutes` | 5 | How long one takes |
 | `minPlayers` | 2 | None starts by itself with fewer players |
 | `events` | sell, speed, drops, heist | Type, strength and weight of each |
 | `koth.speed`, `koth.minutes` | 1.5, 15 | What the winner's clan gets |
+
+## Boosts
+
+A boost makes the generators of one player faster (`speed`) or their sales better (`sales`) for a while. Give one with `/gens boost`, also
+from the console (crates, votes, codes), or sell it in the server shop with `product: gens_boost:speed:2:30` (kind, multiplier, minutes).
+The same strength again makes it longer; another strength has to wait until the running one ends. The time runs on while the player is offline.
 
 ## Prestige and season
 
