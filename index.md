@@ -39,4 +39,7 @@ features:
   - title: Tulpar Farm Limits (free)
     details: Limits on portal, piston and raid farms, and a list of the busiest places. One jar, no platform needed.
     link: /farmlimits/
+  - title: Tulpar Glint (free)
+    details: Ore glows while you mine. Break it in time for extra drops. One jar, no platform needed.
+    link: /glint/
 ---

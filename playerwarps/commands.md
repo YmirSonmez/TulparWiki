@@ -18,6 +18,7 @@ Permission for every player command: `tulparplayerwarps.use` (default: everyone)
 | `/pwarp <warp>` | Visits a warp (asks first if its landing spot is unsafe) |
 | `/pwarp create` | Opens a warp where you stand, inside your claim (name and kind form) |
 | `/pwarp move <warp>` | Moves your warp to where you stand; kind, fee and bank are kept |
+| `/pwarp rename <warp> <name>` | Gives your warp another name; bank, stars, favourites and visits are kept |
 | `/pwarp category <warp> <kind>` | Changes the kind of your warp |
 | `/pwarp description <warp> [text]` | Sets the description; no text clears it |
 | `/pwarp icon <warp>` | The item in your hand becomes the warp's icon |

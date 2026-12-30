@@ -16,7 +16,7 @@ first start. Edit the files, then run `/tg reload` (or restart).
 | `plugins/TulparGames/config.yml` | Module switches, default economy, chat reaction time |
 | `plugins/TulparGames/commands.yml` | Names, aliases, permissions and descriptions of `/tulpargames` and its subcommands |
 | `plugins/TulparGames/messages.yml` | Texts of `/tg` (lists, stats, leaderboard, admin results) |
-| `plugins/TulparGames/shared-messages.yml` | Texts shared by all games (bets, duels, ignore list) |
+| `plugins/TulparGames/shared-messages.yml` | Texts shared by all games (bets, duels, ignore list, the announcement switches of `/preferences`) |
 | `plugins/TulparGames/modules/chat/config.yml` | Chat games: round timing, reward per game, question banks, word lists, prompts |
 | `plugins/TulparGames/modules/math/config.yml` | Math rounds: operators, operand range, prompts |
 | `plugins/TulparGames/modules/objective/config.yml` | Hunt, mine, place, fish, eat, craft and competition rounds |

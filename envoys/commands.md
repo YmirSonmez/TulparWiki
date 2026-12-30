@@ -9,8 +9,8 @@ order: 2
 
 | Command | What it does | Permission |
 |---|---|---|
-| `/envoy` | Shows the wave status | `tulparenvoys.use` |
-| `/envoy list` | Shows the wave status and crates left | `tulparenvoys.use` |
+| `/envoy` | During a wave: the crates left and the way to the nearest one in your world. Between waves: the time until the next one | `tulparenvoys.use` |
+| `/envoy list` | The same as `/envoy` | `tulparenvoys.use` |
 
 ## Admin commands
 

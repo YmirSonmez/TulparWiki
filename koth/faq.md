@@ -34,7 +34,7 @@ Yes. Edit `commands.yml` (name, enabled, permission, aliases) and run `/koth adm
 Yes. Edit the `slots` of a koth in `koths.yml` and set the `zone` time zone. Reload with `/koth admin reload`.
 
 **Can a koth run without an arena?**
-No. The koth always builds its arena with TulparArena.
+Yes. Give the koth a `fixed` place on your own map and it is played there; TulparArena is then not needed. See [Arenas](./arena.md).
 
 **A player was told they are "outside the arena" after a teleport.**
 Ender pearls and chorus fruit that would land outside the arena are refused. Walk back inside.

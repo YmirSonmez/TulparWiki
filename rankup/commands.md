@@ -11,6 +11,7 @@ order: 2
 | Command | What it does | Permission |
 |---|---|---|
 | `/rankup` (aliases `ranks`, `rank`) | Opens the rank ladder. | `tulparrankup.command.rankup` |
+| `/rankup max` | Takes every rank you can afford, one after another. Shift-clicking the next rank in the menu does the same. | `tulparrankup.command.rankup` |
 | `/vip` | Opens the VIP dialog: your package and days left, and every tier's perks and gift. | `tulparrankup.vip.use` |
 
 ## Admin commands

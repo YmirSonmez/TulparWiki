@@ -30,3 +30,28 @@ With `keepInventory: true` (default), a player who dies in the arena keeps their
 
 - Only one koth runs at a time.
 - The arena build must finish within `buildTimeoutSeconds`. If it does not, the koth is given up and nothing is paid.
+
+## A fixed place on your map
+
+A koth can also be played at a place of your own map, for example a tower in the middle of a PvP world. No arena is built, nobody is
+teleported, and TulparArena is not needed for it. Players walk there; the boss bar shows an arrow and the distance.
+
+```yaml
+koths:
+  tower:
+    name: "Clock Tower"
+    mode: CAPTURE
+    captureSeconds: 180
+    zoneRadius: 8
+    fixed:
+      world: world
+      x: -194.5
+      y: 68.0
+      z: 0.5
+      height: 5
+      clansTogether: true
+```
+
+- `y` is the floor players stand on, `height` how many blocks above it still count as the zone.
+- `clansTogether: true`: members of one clan hold the zone together instead of contesting each other.
+- An empty `world` means the koth builds an arena as described above.

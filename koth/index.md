@@ -29,7 +29,7 @@ removed. Each koth is either a **capture** (hold the zone alone for a set time) 
 - Paper 26.3 – 26.4
 - Java 25
 - TulparBootstrap (hard dependency; included in the download)
-- TulparArena (included in the download; hard dependency: it builds the arenas)
+- TulparArena (included in the download; needed only for koths that build an arena, not for those at a [fixed place](./arena.md) on your map)
 - Optional: Vault + any economy plugin (money prizes), PlaceholderAPI (placeholders)
 
 Folia is not supported; use Paper.

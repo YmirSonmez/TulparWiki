@@ -21,6 +21,9 @@ description: Every command of Tulpar Essentials, its permission, and how to rena
 | `/kit preview <kit>` | Shows what a kit contains | `tulparcore.kit.use` |
 | `/giveaway join` | Enters a running giveaway | `tulparcore.giveaway.use` |
 | `/giveaway list` | Lists running giveaways | `tulparcore.giveaway.use` |
+| `/seen <player>` | When a player was last online | `tulparcore.seen.use` |
+| `/playtime [player]` | Time spent on the server; another player's needs `tulparcore.playtime.others` | `tulparcore.playtime.use` |
+| `/near [radius]` | The players around you, the closest first | `tulparcore.near.use` |
 | `/shop` | Opens the market | (none by default) |
 | `/sell`, `/sell hand`, `/sell all` | Sells items | (none by default) |
 

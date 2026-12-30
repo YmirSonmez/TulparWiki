@@ -29,6 +29,11 @@ Only one chat, math or objective round runs at once. Stop the running round with
 The draw needs `minParticipants` distinct players in the pot (default 2). Without that many, the pot carries on to the
 next cycle.
 
+**A player does not want the announcements.**
+`/preferences` (TulparEssentials) has two switches for it: chat games, and games of chance (jackpot, coinflip, dice).
+A player who switches them off still gets the result of a game they joined. The texts of the switches are in
+`shared-messages.yml`.
+
 **The stats are empty.**
 Stats are saved when a game is played. Check the database connection from TulparBootstrap.
 
