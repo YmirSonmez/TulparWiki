@@ -20,7 +20,7 @@ walls. A second press right after it turns the marker into a warning.
 
 ## Installation
 
-1. Put `TulparSignal-1.0.0.jar` into `plugins/`.
+1. Put `TulparSignal-1.0.1.jar` into `plugins/`.
 2. Restart the server. `plugins/TulparSignal/` appears with `config.yml` and `lang/`.
 
 ## Commands

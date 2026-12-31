@@ -20,7 +20,7 @@ itself cannot be damaged, so an arena never needs a reset.
 
 ## Installation
 
-1. Put `TulparCrumble-1.0.0.jar` into `plugins/`.
+1. Put `TulparCrumble-1.0.1.jar` into `plugins/`.
 2. Restart the server. `plugins/TulparCrumble/` appears with `config.yml` and `lang/`.
 
 ## Your first zone

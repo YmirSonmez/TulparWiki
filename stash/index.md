@@ -20,7 +20,7 @@ close. `/stash find diamond` shows which containers hold it, with a glowing icon
 
 ## Installation
 
-1. Put `TulparStash-1.0.0.jar` into `plugins/`.
+1. Put `TulparStash-1.0.1.jar` into `plugins/`.
 2. Restart the server. `plugins/TulparStash/` appears with `config.yml` and `lang/`.
 
 ## Commands

@@ -20,7 +20,7 @@ stone. An arrow above the hotbar leads the player back, and one right click puts
 
 ## Installation
 
-1. Put `TulparGraves-1.0.0.jar` into `plugins/`.
+1. Put `TulparGraves-1.0.1.jar` into `plugins/`.
 2. Restart the server. `plugins/TulparGraves/` appears with `config.yml` and `lang/`.
 
 ## Commands

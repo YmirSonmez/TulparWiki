@@ -20,7 +20,7 @@ popped totem is announced over the enemy's head, and the health of the enemy sta
 
 ## Installation
 
-1. Put `TulparHits-1.0.0.jar` into `plugins/`.
+1. Put `TulparHits-1.0.1.jar` into `plugins/`.
 2. Restart the server. `plugins/TulparHits/` appears with `config.yml`, `styles.yml` and `lang/`.
 
 ## Commands
