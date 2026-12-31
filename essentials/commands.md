@@ -24,6 +24,12 @@ description: Every command of Tulpar Essentials, its permission, and how to rena
 | `/seen <player>` | When a player was last online | `tulparcore.seen.use` |
 | `/playtime [player]` | Time spent on the server; another player's needs `tulparcore.playtime.others` | `tulparcore.playtime.use` |
 | `/near [radius]` | The players around you, the closest first | `tulparcore.near.use` |
+| `/mail` | Opens your mailbox | `tulparcore.mail.use` |
+| `/mail send <player> <message>` | Sends mail, also to a player who is offline | `tulparcore.mail.use` |
+| `/mail clear` | Empties your mailbox | `tulparcore.mail.use` |
+| `/daily` | The daily reward calendar | `tulparcore.daily.use` |
+| `/daily claim` | Takes today's reward without the menu | `tulparcore.daily.use` |
+| `/daily playtime` | Rewards for time played | `tulparcore.daily.use` |
 | `/shop` | Opens the market | (none by default) |
 | `/sell`, `/sell hand`, `/sell all` | Sells items | (none by default) |
 
@@ -35,6 +41,7 @@ description: Every command of Tulpar Essentials, its permission, and how to rena
 | `/giveaway start \| end \| cancel \| reroll` | Manages giveaways | `tulparcore.giveaway.admin` |
 | `/shopadmin discount start \| stop \| list \| menu` | Manages discounts | `tulparcore.shop.admin` |
 | `/kitadmin ...` | Kit management | `tulparcore.kit.admin` |
+| `/daily reload` | Reloads the daily rewards | `tulparcore.daily.admin` |
 | `/essentials list` | Lists every module and its state | `tulparcore.admin.list` |
 | `/essentials enable \| disable <module>` | Switches a module, saved to disk | `tulparcore.admin.enable` / `.disable` |
 | `/essentials enableall \| disableall` | Switches every module | `tulparcore.admin.enableall` / `.disableall` |

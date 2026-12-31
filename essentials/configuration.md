@@ -42,6 +42,13 @@ so it stays off after a restart. The Core module cannot be switched off.
 | `modules/rtp/config.yml` | `worlds.<name>.minRadius`, `maxRadius` | Distance from the search centre |
 | `modules/giveaway/config.yml` | `flushMinutes` | How often giveaway history is written to the database |
 | `modules/voucher/config.yml` | `serial.enabled` | Serial numbers on vouchers |
+| `modules/mail/config.yml` | `boxSize`, `cooldown`, `keepDays` | Mails a box holds, the wait between two mails, days until old mail is deleted |
+| `modules/daily/config.yml` | `days` | The daily calendar, one entry per day in a row; it starts again after the last one |
+| `modules/daily/config.yml` | `graceDays` | Days a player may miss without losing the streak |
+| `modules/daily/config.yml` | `playtime` | One-time rewards for `hours` played; an empty list turns them off |
+| `modules/daily/config.yml` | `remindSeconds` | Seconds after joining until a waiting reward is mentioned; `0` means never |
+
+The daily rewards need a database, and players need `tulparcore.daily.use`.
 
 The full list of keys for each file is generated with the plugin's config reference. Use the names in the files; a
 wrong key is reported in the console at start-up.

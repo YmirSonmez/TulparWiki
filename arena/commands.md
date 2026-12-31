@@ -20,6 +20,8 @@ tab-completes, and a wrong or missing argument shows that command's own usage li
 | `/arena reload` | Closes every instance and reads the templates again |
 | `/arena generator <template> <builder\|none>` | Builds a template with a plugin's builder instead of its schematic |
 | `/arena design` | Opens the design menu |
+| `/arena build <city\|village\|castle\|land> <style> <size> (shape) (setting) [confirm\|seed]` | Builds a whole place where you stand. It asks first; a seed builds that exact place. Shapes: `sprawl` (no regular outline), `long`, `square`, `round`. Settings: `plain`, `river`, `coast`, `hill`, `valley`, `island`, `lake`, `gorge`, `mountain`, `cliffs`, `archipelago`, `sky`. Left out, every place chooses its own |
+| `/arena undo` | Puts back what stood where the last place was built, until the server stops |
 | `/arena sessions` | Lists the live sessions |
 | `/arena end <match>` | Force-ends a live session |
 | `/arena pool status <template>` | Instance counts per state |

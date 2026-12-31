@@ -21,6 +21,7 @@ placed in your world.
 - Several crate tiers, each with its own spawn chance, hologram, colours and optional claim permission
 - Weighted prize pools with items, money and commands; one prize or a bulk open
 - Optional grace period and per-player cooldown between crates
+- A ranking of who opened the most crates at the end of a wave, with optional rewards
 - Admin menu, reload without restart, placeholders for live status
 - Turkish and English included; every text is a file
 

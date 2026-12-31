@@ -45,6 +45,7 @@ the error is written to the console; the rest of the plugin keeps working with t
 | `challengeCooldown.duration` | `10s` | duration | How long a player waits after sending an invitation |
 | `challengeCooldown.tiers` | `[]` | permission to duration | A shorter wait for a permission; the shortest one a player holds wins |
 | `challengeCooldown.bypassPermission` | `''` | permission | Players with it never wait |
+| `rematchSeconds` | `60` | 0 to 600 | How long after a duel of two players `/duel rematch` works; `0` turns it off |
 | `defaultMode` | `classic` | a mode id | The mode a challenge uses when none is named |
 | `disabledWorlds` | `[]` | world names | Worlds in which nobody can challenge or be challenged |
 | `commandWhitelist` | `duel forfeit`, `duels forfeit` | commands | Commands players may use during a match |

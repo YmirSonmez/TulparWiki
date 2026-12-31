@@ -51,6 +51,8 @@ Run `/envoy admin reload` after you change a file.
 | `gracePeriodToggle`, `gracePeriodSeconds` | false, 120 | Crates cannot be opened for this long after the wave starts |
 | `grabCooldownToggle`, `grabCooldownSeconds` | false, 15 | Per-player wait between two crates in one wave |
 | `announcePlayerPickup` | true | Broadcast how many crates are left after each open |
+| `resultPlayers` | 3 | When a wave ends, name this many players who opened the most crates; 0 turns it off |
+| `topRewards` | empty | Rewards by place: the first entry goes to the first place. Players who have left get nothing |
 
 ## Tiers (`modules/envoy/config.yml`, under `tiers`)
 

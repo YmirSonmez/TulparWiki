@@ -14,13 +14,14 @@ All files are in `plugins/TulparFishing/`. Run `/fishing admin reload` after an 
 | `rarities.yml` | Rarity names, colours, weights, the luck bonus and announcements |
 | `games.yml` | Catch-game profiles (`profiles`), their visuals and `bedrockVisual` |
 | `rod.yml` | Rod levels: `levels` with cost, bite speed, luck, ease, zone and double-catch chance |
+| `catalog.yml` | `rewards`: what a number of different fish brings, given once each; `species: 0` means every fish |
 | `loot.yml` | `drops`: rare items that can come up with a catch |
 | `tournaments.yml` | Slots, zone, minimum players, progress interval, bossbar, worlds, prizes |
 | `messages.yml` | Every player text |
 | `commands.yml` | Command names, switches, aliases and permissions |
 | `notifications.yml` | Discord and staff events: tournament start and end, admin changes |
 | `database.yml` | Database (the platform's settings apply) |
-| `menus/` | Menus: `fishing`, `fishing_rod`, `fishing_tournament`, `fishing_catalog`, `fishing_tutorial` |
+| `menus/` | Menus: `fishing`, `fishing_rod`, `fishing_tournament`, `fishing_catalog`, `fishing_catalog_rewards`, `fishing_tutorial` |
 
 ## Important keys in config.yml
 

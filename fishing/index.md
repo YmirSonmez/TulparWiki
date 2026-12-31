@@ -17,6 +17,7 @@ rod, record every species in the catalog, and join tournaments that run on a sch
 - Fish tables with rarity, length, water or lava, biome, day or night and weather
 - Five rod upgrades: bite speed, luck, ease and a chance of a second fish
 - A catalog of every species caught
+- One-time rewards for filling the catalog
 - Loot drops that can come up with a catch
 - Scheduled tournaments with seven types, a boss bar, standings and prizes
 - Practice mode for every game without a fish

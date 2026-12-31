@@ -25,6 +25,7 @@ Two permissions decide what a player can use:
 | `/duel challenge <player> [mode] [kit]` | Sends a duel invitation. Without a mode, the default mode (`classic`) is used | `tulparduels.use` |
 | `/duel accept`, `/duel deny` | Answers the invitation you received | `tulparduels.use` |
 | `/duel cancel` | Takes back the invitation you sent | `tulparduels.use` |
+| `/duel rematch` | Plays your last duel again with the same settings, within a minute of its end | `tulparduels.use` |
 | `/duel forfeit` | Gives up the match you are in | `tulparduels.use` |
 | `/duel leave` | Stops spectating a match | `tulparduels.use` |
 | `/duel queue join`, `/duel queue leave`, `/duel queue menu` | Joins or leaves the ranked queue, or opens the queue menu | `tulparduels.use` |
